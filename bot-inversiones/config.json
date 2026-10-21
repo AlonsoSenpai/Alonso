@@ -1,0 +1,19 @@
+{
+  "broker": "racional",
+  "xtb_enabled": false,
+  "perfil": "moderado",
+  "limites": {
+    "max_por_posicion_pct": 10,
+    "max_por_operacion_pct_caja": 33,
+    "caja_minima_pct": 5,
+    "stop_revision_caida_pct": -15
+  },
+  "watchlist": ["AAPL", "MSFT", "KO", "JNJ", "O", "VYM", "SCHD", "VOO"],
+  "noticias_rss": [
+    "https://feeds.finance.yahoo.com/rss/2.0/headline?s={ticker}&region=US&lang=en-US",
+    "https://news.google.com/rss/search?q={ticker}+stock&hl=en-US&gl=US&ceid=US:en"
+  ],
+  "noticias_macro_rss": [
+    "https://news.google.com/rss/search?q=federal+reserve+OR+inflation+OR+recession&hl=en-US&gl=US&ceid=US:en"
+  ]
+}

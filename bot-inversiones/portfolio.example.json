@@ -1,0 +1,11 @@
+{
+  "actualizado": "2026-10-21",
+  "moneda": "USD",
+  "caja": 500.0,
+  "dividendos_recibidos_ytd": 12.4,
+  "posiciones": [
+    {"ticker": "VOO",  "acciones": 1.5,  "costo_promedio": 480.0},
+    {"ticker": "KO",   "acciones": 8,    "costo_promedio": 62.0},
+    {"ticker": "AAPL", "acciones": 3,    "costo_promedio": 195.0}
+  ]
+}
