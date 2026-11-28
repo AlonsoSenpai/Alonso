@@ -895,9 +895,11 @@ class Component extends DCLogic {
       ]).map(p => ({ ...p, url: p.url || '', imgBg: p.img ? 'url(' + p.img + ')' : p.url ? 'url(https://image.thum.io/get/width/1200/crop/750/' + p.url + ')' : 'none', imgLabel: p.url || p.img ? '' : ' // IMAGEN DEL PROYECTO', cursor: p.url ? 'pointer' : 'default', open: p.url ? (e => { if (e.target.closest('a')) return; window.open(p.url, '_blank', 'noopener'); }) : undefined })),
       videos: dl([
         { title: 'Video destacado', dur: 'YouTube', yt: 'J6aJD-9avko' },
-        { title: 'Reel 2025', dur: '01:42' },
-        { title: 'Secuencia de título — Helios', dur: '00:38' },
-        { title: 'Proceso: Colonia Kepler', dur: '04:15' }
+        { title: 'Caso Extraño — El Karisiri', dur: '08:18', yt: '6BPFSJFFeM0' },
+        { title: 'The Show-Me Archive — Jesse James', dur: '07:10', yt: '-DkPhDJmVZo' },
+        { title: 'Chef Vizcacha — Fideos con salsa', dur: '02:26', yt: 'EB292Lnl8-A' },
+        { title: 'Alexia Valeria — Resumen gamer', dur: '06:25', yt: '61A515c3hLY' },
+        { title: 'Puerta al Ático — Ocarina of Time', dur: '08:23', yt: 'ESN0_ijo26A' }
       ]).map(v => ({ ...v, hasThumb: !!v.yt, thumbBg: v.yt ? 'url(https://i.ytimg.com/vi/' + v.yt + '/hqdefault.jpg)' : 'none', playing: !!v.yt && s.playing === v.yt, embed: v.yt ? 'https://www.youtube.com/embed/' + v.yt + '?autoplay=1&rel=0' : '', play: () => { if (v.yt) this.setState({ playing: v.yt }); } })),
       illus: ILLUS.map(([id, title], i) => ({ id, title, n: String(i + 1).padStart(2, '0'), d: (.6 + Math.min(i, 9) * .09).toFixed(2) + 's', d2: (1.25 + Math.min(i, 9) * .09).toFixed(2) + 's', img: React.createElement('img', { src: 'https://lh3.googleusercontent.com/d/' + id + '=w800', alt: title || 'Ilustración', loading: 'lazy', referrerPolicy: 'no-referrer', style: { display: 'block', width: '100%', height: '100%', objectFit: 'cover' } }), open: () => this.setState({ lb: i }) })),
       designs: dl(this.DESIGNS).map((d, i) => ({ ...d, thumbPad: d.full || d.fitW ? '0' : '12px 12px 34px', thumbBgc: d.clear ? 'transparent' : '#f5f7ff', thumbs: (d.thumbImgs || d.imgs || []).map((id, k) => ({ ...(d.diag ? { pos: 'absolute', l: k ? '38%' : '4%', t: k ? '38%' : '4%', w: '58%', h: '58%' } : { pos: 'relative', l: 'auto', t: 'auto', w: 'auto', h: 'auto' }), size: d.fitW ? '100% auto' : 'contain', bg: 'url(https://lh3.googleusercontent.com/d/' + id + '=w600)' })), open: () => this.setState({ dz: i, dzOut: false }) }))
