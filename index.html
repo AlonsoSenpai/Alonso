@@ -240,7 +240,7 @@ a:hover{color:#b3f4ff}
 <div style="display:flex; flex-direction:column; gap:12px; cursor:pointer">
 <div onClick="{{ v.play }}" style="position:relative; overflow:hidden; animation:glitchIn .95s linear {{ v.d }} backwards; aspect-ratio:16/9; display:flex; align-items:center; justify-content:center; background:repeating-linear-gradient(135deg,rgba(0,217,255,.07) 0 8px,transparent 8px 16px); border:1px solid rgba(170,178,205,.28); transition:border-color .3s" style-hover="border-color:#ff2bd6">
 <sc-if value="{{ v.hasThumb }}" hint-placeholder-val="{{ false }}">
-<div role="img" aria-label="{{ v.title }}" style="position:absolute; inset:0; background-image:{{ v.thumbBg }}; background-size:cover; background-position:center; opacity:.85"></div>
+<div role="img" aria-label="{{ v.title }}" style="position:absolute; inset:0; background-color:{{ v.thumbBgc }}; background-image:{{ v.thumbBg }}; background-size:{{ v.thumbSize }}; background-repeat:no-repeat; background-position:center; opacity:.85"></div>
 <div style="position:absolute; inset:0; background:linear-gradient(180deg,rgba(5,12,20,.1),rgba(5,12,20,.55))"></div>
 </sc-if>
 <div style="width:54px; height:54px; transform:rotate(45deg); border:2px solid #ff2bd6; display:flex; align-items:center; justify-content:center; box-shadow:0 0 18px rgba(255,43,214,.4)">
@@ -248,6 +248,9 @@ a:hover{color:#b3f4ff}
 </div>
 <span style="position:absolute; left:12px; top:10px; font-family:'Share Tech Mono',monospace; font-size:12px; letter-spacing:.14em; color:#9aa3bb">V-{{ v.n }} // VÍDEO</span>
 <span style="position:absolute; right:12px; bottom:10px; font-family:'Share Tech Mono',monospace; font-size:13px; color:#dde2ec">{{ v.dur }}</span>
+<sc-if value="{{ v.playingFile }}" hint-placeholder-val="{{ false }}">
+<video ref="{{ v.vref }}" src="{{ v.file }}" title="{{ v.title }}" style="position:absolute; inset:0; width:100%; height:100%; object-fit:contain; z-index:3; background:#000"></video>
+</sc-if>
 <sc-if value="{{ v.playing }}" hint-placeholder-val="{{ false }}">
 <iframe src="{{ v.embed }}" title="{{ v.title }}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="" style="position:absolute; inset:0; width:100%; height:100%; border:0; z-index:3; background:#000"></iframe>
 </sc-if><div style="position:absolute; inset:0; pointer-events:none; animation:noise .4s steps(1) {{ v.d }} 3, fadeOut .45s ease-out {{ v.d2 }} forwards"></div><div style="position:absolute; left:0; right:0; top:0; height:3px; pointer-events:none; background:#b3f4ff; box-shadow:0 0 14px #00d9ff; opacity:0; animation:tear .75s linear {{ v.d }}"></div>
@@ -895,12 +898,15 @@ class Component extends DCLogic {
       ]).map(p => ({ ...p, url: p.url || '', imgBg: p.img ? 'url(' + p.img + ')' : p.url ? 'url(https://image.thum.io/get/width/1200/crop/750/' + p.url + ')' : 'none', imgLabel: p.url || p.img ? '' : ' // IMAGEN DEL PROYECTO', cursor: p.url ? 'pointer' : 'default', open: p.url ? (e => { if (e.target.closest('a')) return; window.open(p.url, '_blank', 'noopener'); }) : undefined })),
       videos: dl([
         { title: 'Video destacado', dur: 'YouTube', yt: 'J6aJD-9avko' },
+        { title: 'Dreyer Publicidad — Impresión offset y digital', dur: '00:22', file: 'videos/dreyer.mp4', poster: 'videos/dreyer.jpg' },
+        { title: 'Casa Iberia — Materiales, herramientas y asesoría', dur: '00:29', file: 'videos/casa-iberia.mp4', poster: 'videos/casa-iberia.jpg' },
+        { title: 'Koaster.cl — Posavasos que hablan de ti', dur: '00:15', file: 'videos/koaster.mp4', poster: 'videos/koaster.jpg' },
         { title: 'Caso Extraño — El Karisiri', dur: '08:18', yt: '6BPFSJFFeM0' },
         { title: 'The Show-Me Archive — Jesse James', dur: '07:10', yt: '-DkPhDJmVZo' },
         { title: 'Chef Vizcacha — Fideos con salsa', dur: '02:26', yt: 'EB292Lnl8-A' },
         { title: 'Alexia Valeria — Resumen gamer', dur: '06:25', yt: '61A515c3hLY' },
         { title: 'Puerta al Ático — Ocarina of Time', dur: '08:23', yt: 'ESN0_ijo26A' }
-      ]).map(v => ({ ...v, hasThumb: !!v.yt, thumbBg: v.yt ? 'url(https://i.ytimg.com/vi/' + v.yt + '/hqdefault.jpg)' : 'none', playing: !!v.yt && s.playing === v.yt, embed: v.yt ? 'https://www.youtube.com/embed/' + v.yt + '?autoplay=1&rel=0' : '', play: () => { if (v.yt) this.setState({ playing: v.yt }); } })),
+      ]).map(v => ({ ...v, hasThumb: !!(v.yt || v.poster), thumbBg: v.yt ? 'url(https://i.ytimg.com/vi/' + v.yt + '/hqdefault.jpg)' : v.poster ? 'url(' + v.poster + ')' : 'none', thumbSize: v.poster ? 'contain' : 'cover', thumbBgc: v.poster ? '#000' : 'transparent', file: v.file || '', vref: el => { if (el && !el.controls) { el.controls = true; el.playsInline = true; el.play().catch(() => {}); } }, playing: !!v.yt && s.playing === v.yt, playingFile: !!v.file && s.playing === v.file, embed: v.yt ? 'https://www.youtube.com/embed/' + v.yt + '?autoplay=1&rel=0' : '', play: () => { if (v.yt || v.file) this.setState({ playing: v.yt || v.file }); } })),
       illus: ILLUS.map(([id, title], i) => ({ id, title, n: String(i + 1).padStart(2, '0'), d: (.6 + Math.min(i, 9) * .09).toFixed(2) + 's', d2: (1.25 + Math.min(i, 9) * .09).toFixed(2) + 's', img: React.createElement('img', { src: 'https://lh3.googleusercontent.com/d/' + id + '=w800', alt: title || 'Ilustración', loading: 'lazy', referrerPolicy: 'no-referrer', style: { display: 'block', width: '100%', height: '100%', objectFit: 'cover' } }), open: () => this.setState({ lb: i }) })),
       designs: dl(this.DESIGNS).map((d, i) => ({ ...d, thumbPad: d.full || d.fitW ? '0' : '12px 12px 34px', thumbBgc: d.clear ? 'transparent' : '#f5f7ff', thumbs: (d.thumbImgs || d.imgs || []).map((id, k) => ({ ...(d.diag ? { pos: 'absolute', l: k ? '38%' : '4%', t: k ? '38%' : '4%', w: '58%', h: '58%' } : { pos: 'relative', l: 'auto', t: 'auto', w: 'auto', h: 'auto' }), size: d.fitW ? '100% auto' : 'contain', bg: 'url(https://lh3.googleusercontent.com/d/' + id + '=w600)' })), open: () => this.setState({ dz: i, dzOut: false }) }))
     };

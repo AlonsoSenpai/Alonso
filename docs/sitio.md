@@ -68,6 +68,9 @@ Desde niño me ha interesado hacer dibujos, historietas y querer animar cosas. C
 *Animaciones, reels y piezas en movimiento.*
 
 - **Video destacado** — YouTube `J6aJD-9avko`
+- **Dreyer Publicidad — Impresión offset y digital** — clip propio vertical (`videos/dreyer.mp4`, 22 s)
+- **Casa Iberia — Materiales, herramientas y asesoría** — clip propio vertical (`videos/casa-iberia.mp4`, 29 s)
+- **Koaster.cl — Posavasos que hablan de ti** — clip propio vertical (`videos/koaster.mp4`, 15 s)
 - **Caso Extraño — El Karisiri** — YouTube `6BPFSJFFeM0`
 - **The Show-Me Archive — Jesse James** — YouTube `-DkPhDJmVZo`
 - **Chef Vizcacha — Fideos con salsa** — YouTube `EB292Lnl8-A`
