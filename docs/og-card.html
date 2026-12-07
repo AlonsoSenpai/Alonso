@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<!-- Fuente de img/og-card.jpg (imagen al compartir el enlace). Se exporta con:
+     chrome --headless --screenshot=img/og-card.png --window-size=1200,630 docs/og-card.html -->
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { width: 1200px; height: 630px; overflow: hidden; background: #07080d; font-family: 'Rajdhani', sans-serif; color: #f5f7ff; position: relative; }
+  .dots { position: absolute; inset: 0; background-image: radial-gradient(rgba(0,217,255,.35) 1px, transparent 1.4px); background-size: 30px 30px; opacity: .5; }
+  .glow { position: absolute; inset: 0; background: radial-gradient(ellipse at 30% 40%, rgba(0,110,150,.35), transparent 60%); }
+  .photo { position: absolute; right: 0; top: 0; width: 470px; height: 630px; background: url(../img/alonso.jpg) 50% 28% / cover; }
+  .photo::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #07080d 0%, rgba(7,8,13,.35) 30%, rgba(7,8,13,0) 60%); }
+  .frame { position: absolute; inset: 22px; border: 2px solid rgba(0,217,255,.45); clip-path: polygon(24px 0, calc(100% - 24px) 0, 100% 24px, 100% calc(100% - 24px), calc(100% - 24px) 100%, 24px 100%, 0 calc(100% - 24px), 0 24px); }
+  .content { position: absolute; left: 76px; top: 70px; width: 700px; display: flex; flex-direction: column; gap: 22px; }
+  .tag { font-family: 'Share Tech Mono', monospace; font-size: 22px; letter-spacing: .2em; color: #00d9ff; text-transform: uppercase; display: flex; align-items: center; gap: 14px; }
+  .tag i { width: 14px; height: 14px; background: #25d366; display: inline-block; }
+  h1 { font-size: 96px; line-height: .9; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; text-shadow: 4px 0 0 rgba(0,184,230,.85), 0 0 30px rgba(0,217,255,.35); }
+  h2 { font-size: 46px; line-height: 1.05; font-weight: 700; color: #f5f7ff; }
+  h2 b { color: #ff2bd6; }
+  .foot { font-family: 'Share Tech Mono', monospace; font-size: 24px; letter-spacing: .12em; color: #b4bccb; }
+  .foot span { color: #00d9ff; }
+  .bar { position: absolute; left: 76px; bottom: 70px; width: 260px; height: 10px; background: repeating-linear-gradient(-45deg, rgba(0,217,255,.6) 0 8px, transparent 8px 16px); }
+</style>
+</head>
+<body>
+<div class="glow"></div><div class="dots"></div>
+<div class="photo"></div>
+<div class="frame"></div>
+<div class="content">
+  <div class="tag"><i></i>alonsochang.cl · Arica, Chile</div>
+  <h1>Alonso<br>Chang</h1>
+  <h2>Contenido para redes y<br><b>videos animados</b> para tu negocio</h2>
+  <div class="foot">Posts <span>·</span> Historias <span>·</span> Reels</div>
+</div>
+<div class="bar"></div>
+</body>
+</html>

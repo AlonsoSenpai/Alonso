@@ -2,90 +2,46 @@
 
 **Sitio:** https://alonsochang.cl
 **Repositorio:** https://github.com/AlonsoSenpai/Alonso
-**Título:** Alonso Chang - Diseñador
-**Descripción:** Portafolio de Alonso Chang, diseñador multimedia e ilustrador de Arica, Chile.
+**Título:** Alonso Chang — Diseño y motion para redes
+**Descripción:** Alonso Chang, diseñador y motion designer en Arica, Chile. Contenido para redes, reels animados y diseño para negocios y agencias de Chile y Latinoamérica.
+**Imagen al compartir:** `img/og-card.jpg` (1200×630; fuente editable en `docs/og-card.html`)
 
 ---
 
 ## Estructura
 
-Sitio de una sola página con estética de "consola mecánica" (fondo oscuro, cian y magenta, esquinas cortadas, retícula de puntos animada).
+Sitio de una sola página con estética de "consola mecánica" (fondo oscuro, cian y magenta, esquinas cortadas, retícula de puntos animada). Entra directo al sitio, sin pantalla de bienvenida: barra superior con botón de WhatsApp, menú con 9 secciones, ventana central animada y botón flotante de WhatsApp en todas las secciones.
 
-1. **Bienvenida** (solo la primera visita): "BIENVENIDO — A continuación verás todo el historial de mis trabajos y proyectos." + botón **Ingresar**.
-2. **Transición** de barras magenta con "ALONSO CHANG · Diseñador Multimedia · Ilustrador".
-3. **Sitio**: barra superior, menú lateral con 8 secciones y ventana central animada.
+**WhatsApp:** +56 9 6625 0043 (`56966250043`). Todos los botones abren `wa.me` con un mensaje ya escrito; los de los planes incluyen el nombre del plan.
+
+### Cabecera (arriba de Vídeos)
+- **Contenido para redes y videos animados para tu negocio**
+- Posts, historias y reels con tu marca. Trabajo con negocios y agencias de Chile y Latinoamérica.
+- Botones: **Escríbeme por WhatsApp** · **Ver trabajos** (baja a los videos)
+- + 2 piezas de muestra gratis para que veas cómo quedaría tu marca.
 
 ---
 
-## 01 · Historia
-*Quién soy, de dónde vengo y cómo llegué hasta aquí.*
+## 01 · Vídeos
+*Animaciones y reels para marcas, y edición para YouTube.*
 
-Mi nombre es Alonso Daniel Chang Raimondi, soy de Arica, Chile.
+**Motion para marcas** (clips verticales propios en `videos/`)
+- **Casa Iberia — Concepto de animación** — CONCEPTO (no fue encargo del cliente), 29 s
+- **Koaster.cl — Posavasos que hablan de ti** — 15 s
+- **Dreyer Publicidad — Impresión offset y digital** — 22 s
 
-Desde niño me ha interesado hacer dibujos, historietas y querer animar cosas. Con el paso del tiempo he ido aprendiendo varias técnicas y uso de softwares con los que hago mis actuales trabajos. Soy muy observador y en ocasiones hasta perfeccionista.
+**Edición y animación para YouTube**
+- Caso Extraño — El Karisiri (`6BPFSJFFeM0`)
+- The Show-Me Archive — Jesse James (`-DkPhDJmVZo`)
+- Chef Vizcacha — Fideos con salsa (`EB292Lnl8-A`)
+- Alexia Valeria — Resumen gamer (`61A515c3hLY`)
+- Puerta al Ático — Ocarina of Time (`ESN0_ijo26A`)
+- Animación 2D de autor (2013) (`J6aJD-9avko`)
 
-| | |
-|---|---|
-| Ciudad | Arica, Chile |
-| Especialidad | Ilustración · Diseño · Dirección de arte |
-| Estado | Disponible para nuevos proyectos |
+## 02 · Diseños
+*Posts para redes, identidad y piezas gráficas.*
 
-### Trayectoria
-- **1995** — Inicié mis estudios escolares en el Liceo Domingo Santa María, en Arica.
-- **2008** — Terminé cuarto medio con 17 años.
-- **2009** — Me tomé un año sabático, aunque lo dediqué a preparar la PSU (en ese entonces), a animar e ilustrar en digital. Ese año también usé mucho RPG Maker, un software para hacer juegos RPG.
-- **2010** — Ingresé a Ingeniería Mecánica en la UTA, lo que me terminó aburriendo, y posteriormente me cambié de carrera.
-- **2011** — Ingresé a Diseño Multimedia en la misma universidad. Ahí aprendí a usar muchos programas, especialmente los de Adobe, y me interioricé en la fotografía, la grabación y, en especial, la edición de video. También conocí Unity, un motor gráfico para hacer aplicaciones y videojuegos.
-- **2012** — Hice mi primera práctica profesional en Dreyer Publicidad, donde terminé siendo Jefe del Área de Producción. Actualmente sigo ahí y tengo buena relación con el equipo.
-- **2014** — Presenté mi tesis.
-- **2015** — Egresé como Diseñador en Comunicaciones Multimedia.
-- **2016** — En paralelo, hice clases en la UTA para el ramo Taller de Diseño durante un semestre.
-- **2017** — A través de Dreyer y junto al Mineduc, me invitaron a diseñar y diagramar Suma Qamaña, un libro en aymara para primero básico.
-- **2018** — Diseñé la edición de Suma Qamaña para segundo básico.
-
-## 02 · Empleos
-*Los lugares y equipos con los que he trabajado.*
-
-| Año | Empresa | Cargo | Descripción |
-|---|---|---|---|
-| 2025 | Universidad de Tarapacá | Profesor de Recursos Gráficos | — |
-| 2016 | Universidad de Tarapacá | Profesor de Taller de Diseño | — |
-| 2015 | Dreyer Publicidad | Jefe del Área de Producción | — |
-| 2014 | Freelance | Ilustrador | Ilustraciones para un profesor de informática. |
-| 2012 | Dreyer Publicidad | Diseñador | — |
-
-## 03 · Proyectos
-*Una selección de trabajos completos, de la idea a la entrega.*
-
-| Proyecto | Tipo | Descripción | Enlace |
-|---|---|---|---|
-| Starclans | Videojuego · Unity | Un videojuego que estamos desarrollando con Claude Code y Unity. | — |
-| Neon Tetris | Videojuego multijugador | Un Tetris multijugador con poderes. | — |
-| Medidor de porciones | Sitio web | Un sitio web que calcula las cantidades de cada ingrediente según el número de comensales. | https://www.medidordeporciones.com/ |
-| Koaster.cl | Tienda online | Mi tienda de posavasos personalizados, con envíos a todo Chile. | https://koaster.cl/ |
-
-## 04 · Vídeos
-*Animaciones, reels y piezas en movimiento.*
-
-- **Video destacado** — YouTube `J6aJD-9avko`
-- **Dreyer Publicidad — Impresión offset y digital** — clip propio vertical (`videos/dreyer.mp4`, 22 s)
-- **Casa Iberia — Materiales, herramientas y asesoría** — clip propio vertical (`videos/casa-iberia.mp4`, 29 s)
-- **Koaster.cl — Posavasos que hablan de ti** — clip propio vertical (`videos/koaster.mp4`, 15 s)
-- **Caso Extraño — El Karisiri** — YouTube `6BPFSJFFeM0`
-- **The Show-Me Archive — Jesse James** — YouTube `-DkPhDJmVZo`
-- **Chef Vizcacha — Fideos con salsa** — YouTube `EB292Lnl8-A`
-- **Alexia Valeria — Resumen gamer** — YouTube `61A515c3hLY`
-- **Puerta al Ático — Ocarina of Time** — YouTube `ESN0_ijo26A`
-
-## 05 · Ilustraciones
-*Personajes y exploraciones visuales.*
-
-50 ilustraciones (Google Drive), con visor a pantalla completa (flechas ←/→, Esc para cerrar). Con título:
-
-Solid Snake, Juri Han, Hex Maniac, Nair gótica, Oogie Boogie, Miku chilena, Miserable · Elden Ring, Christiane Endler, Laura Pergolizzi, Freddie Mercury, Niko, Red, Lyra, Lorelei, Green, Misty, Erika, Sabrina, Zelda · TotK, Zoe celosa, Guard, Yellow, Flexible Cheerleader, Mario RPG + logo, Mario RPG, Green Ranger, 2B, Pauline, Ciervo arquera, Cocodrilo, Desert Fox isométrico, Sandman, Charizard, Kohaku, Blastoise, Venusaur, Bruji Nair *(+ 13 sin título)*.
-
-## 06 · Diseños
-*Identidad, interfaces y piezas gráficas.*
+Las imágenes pueden ser ID de Google Drive o rutas locales `img/...`. Etiqueta `badge`: **PROPUESTA** (no fue encargo pagado) o **CONCEPTO** (marca ficticia).
 
 ### Fumix — Logotipo · Banda (2023)
 - **Rol:** Diseño de logotipo · **Herramientas:** Illustrator · Photoshop
@@ -107,21 +63,94 @@ Solid Snake, Juri Han, Hex Maniac, Nair gótica, Oogie Boogie, Miku chilena, Mis
 - **Cliente:** Francisco González · **Rol:** Identidad visual · **Herramientas:** Illustrator
 - Francisco González, gásfiter, necesitaba una identidad que le permitiera presentar con claridad sus dos líneas de trabajo: gasfitería de agua y gasfitería de gas licuado. La solución fue un sistema con una base común y dos versiones que diferencian cada servicio, pensado para aplicarse en piezas prácticas del día a día, como imanes promocionales.
 
-## 07 · Dominio
-*Máquinas, software e inteligencia artificial que manejo.*
+## 03 · Para negocios
+*Planes claros, con precio, para que tu marca publique seguido.*
 
-**Máquinas:** Plotter Roland 90% · Plotter ThunderJet 85% · Máquina cortadora láser 80% · Cama plana ArtisJet 85%
+| Plan | Incluye | Precio |
+|---|---|---|
+| Pieza suelta | 1 post o historia con tu marca | desde $15.000 |
+| Reel animado | 1 video de 10 a 20 s con tu logo, textos y música | desde $40.000 |
+| Plan mensual (Recomendado) | 8 posts + 2 reels al mes, con calendario de publicaciones | desde $180.000 / mes |
 
-**Software:** Adobe Illustrator 95% · Adobe Photoshop 90% · Adobe Audition 70% · Final Cut 80% · Movavi 75% · CapCut 85% · Blender 60% · Unity 70% · VersaWorks 90% · PhotoPrint 85%
+Cada plan tiene un botón **Lo quiero** → WhatsApp con el nombre del plan.
 
-**Inteligencia artificial:** Claude CoWork 85% · Claude Code 85% · ChatGPT 90% · Gemini 80% · Google Flow 75% · Kling AI 80% · Grok 70%
+**Para agencias:** trabajo como proveedor externo, con tu marca y tus plazos. Escríbeme para cotizar.
 
-## 08 · Contacto
-*Abre un canal de comunicación.*
+## 04 · Cómo trabajo
+*Antes de pagar nada, ves cómo quedaría tu marca.*
+
+1. **Me mandas tu logo y 3 o 4 fotos** — de tu local o de tus productos.
+2. **En 48 horas recibes 2 muestras gratis** — un post y un reel corto con tu marca, con marca de agua.
+3. **Si te gustan, eliges un plan y partimos** — pago 50% al inicio y 50% al entregar.
+
+Botón: **Pedir mis 2 muestras gratis**. Testimonios (`TESTIMONIALS`, `{ frase, nombre, negocio }`): el bloque aparece solo cuando hay al menos uno.
+
+## 05 · Contacto
+*Escríbeme por WhatsApp o déjame un mensaje.*
 
 Si te gustó lo que viste y te interesa trabajar conmigo, no dudes en escribirme. Estaré encantado de conversar sobre tu proyecto.
 
-Formulario: Nombre · Correo · Asunto · Mensaje → enviado con FormSubmit al Gmail de Alonso (con antispam y "responder a" el visitante).
+Botón de WhatsApp + formulario (Nombre · Correo · Asunto · Mensaje) enviado con FormSubmit al Gmail de Alonso (con antispam y "responder a" el visitante).
+
+## 06 · Historia
+*Quién soy, de dónde vengo y cómo llegué hasta aquí.*
+
+Mi nombre es Alonso Daniel Chang Raimondi, soy de Arica, Chile.
+
+Desde niño me ha interesado hacer dibujos, historietas y querer animar cosas. Con el paso del tiempo he ido aprendiendo varias técnicas y uso de softwares con los que hago mis actuales trabajos. Soy muy observador y en ocasiones hasta perfeccionista.
+
+| | |
+|---|---|
+| Ciudad | Arica, Chile |
+| Especialidad | Motion graphics · Diseño para redes · Ilustración |
+| Estado | Disponible para proyectos con negocios y agencias |
+
+### Trayectoria
+- **1995** — Inicié mis estudios escolares en el Liceo Domingo Santa María, en Arica.
+- **2008** — Terminé cuarto medio con 17 años.
+- **2009** — Me tomé un año sabático, aunque lo dediqué a preparar la PSU (en ese entonces), a animar e ilustrar en digital. Ese año también usé mucho RPG Maker, un software para hacer juegos RPG.
+- **2010** — Ingresé a Ingeniería Mecánica en la UTA, lo que me terminó aburriendo, y posteriormente me cambié de carrera.
+- **2011** — Ingresé a Diseño Multimedia en la misma universidad. Ahí aprendí a usar muchos programas, especialmente los de Adobe, y me interioricé en la fotografía, la grabación y, en especial, la edición de video. También conocí Unity, un motor gráfico para hacer aplicaciones y videojuegos.
+- **2012** — Hice mi primera práctica profesional en Dreyer Publicidad, donde terminé siendo Jefe del Área de Producción. Actualmente sigo ahí y tengo buena relación con el equipo.
+- **2014** — Presenté mi tesis.
+- **2015** — Egresé como Diseñador en Comunicaciones Multimedia.
+- **2016** — En paralelo, hice clases en la UTA para el ramo Taller de Diseño durante un semestre.
+- **2017** — A través de Dreyer y junto al Mineduc, me invitaron a diseñar y diagramar Suma Qamaña, un libro en aymara para primero básico.
+- **2018** — Diseñé la edición de Suma Qamaña para segundo básico.
+
+## 07 · Empleos
+*Los lugares y equipos con los que he trabajado.*
+
+| Año | Empresa | Cargo | Descripción |
+|---|---|---|---|
+| 2025 | Universidad de Tarapacá | Profesor de Recursos Gráficos | — |
+| 2016 | Universidad de Tarapacá | Profesor de Taller de Diseño | — |
+| 2015 | Dreyer Publicidad | Jefe del Área de Producción | — |
+| 2014 | Freelance | Ilustrador | Ilustraciones para un profesor de informática. |
+| 2012 | Dreyer Publicidad | Diseñador | — |
+
+## 08 · Ilustraciones
+*Personajes propios y exploraciones visuales.*
+
+Destacadas (`ILLUS_FEATURED`, 10): Nair gótica, Bruji Nair, Ciervo arquera, Cocodrilo, Desert Fox isométrico, Zoe celosa, Miku chilena, Christiane Endler, Freddie Mercury, Zelda · TotK.
+
+Botón **Ver más ilustraciones (fan art)** despliega el resto de las que tienen título (37 en total). Las 13 sin título ya no se muestran. Visor a pantalla completa (flechas ←/→, Esc para cerrar).
+
+## 09 · Proyectos
+*Proyectos personales: videojuegos y sitios web.*
+
+| Proyecto | Tipo | Descripción | Enlace |
+|---|---|---|---|
+| Starclans | Videojuego · Unity | Un videojuego que estamos desarrollando con Claude Code y Unity. | — |
+| Neon Tetris | Videojuego multijugador | Un Tetris multijugador con poderes. | — |
+| Medidor de porciones | Sitio web | Un sitio web que calcula las cantidades de cada ingrediente según el número de comensales. | https://www.medidordeporciones.com/ |
+| Koaster.cl | Tienda online | Mi tienda de posavasos personalizados, con envíos a todo Chile. | https://koaster.cl/ |
+
+## Sección retirada: Dominio
+Se quitó del sitio (no ayudaba a vender). Datos, por si se quieren reutilizar:
+**Máquinas:** Plotter Roland 90% · Plotter ThunderJet 85% · Máquina cortadora láser 80% · Cama plana ArtisJet 85%
+**Software:** Adobe Illustrator 95% · Adobe Photoshop 90% · Adobe Audition 70% · Final Cut 80% · Movavi 75% · CapCut 85% · Blender 60% · Unity 70% · VersaWorks 90% · PhotoPrint 85%
+**Inteligencia artificial:** Claude CoWork 85% · Claude Code 85% · ChatGPT 90% · Gemini 80% · Google Flow 75% · Kling AI 80% · Grok 70%
 
 ---
 
@@ -129,16 +158,20 @@ Formulario: Nombre · Correo · Asunto · Mensaje → enviado con FormSubmit al 
 
 | | |
 |---|---|
-| Archivos | `index.html` (plantilla, lógica y contenido), `support.js` (runtime), `img/`, `favicon.svg`, `CNAME` |
+| Archivos | `index.html` (plantilla, lógica y contenido), `support.js` (runtime), `img/`, `videos/`, `favicon.svg`, `CNAME` |
 | Hosting | GitHub Pages, rama `main`, HTTPS forzado |
 | Dominio | alonsochang.cl — NIC Chile (vence 04/10/2027) |
 | DNS | Cloudflare (`kanye` / `sharon.ns.cloudflare.com`): 4 registros A a GitHub Pages + CNAME `www` → `alonsosenpai.github.io`, todos "DNS only" |
 | Formulario | FormSubmit (activado) |
 | Tipografías | Rajdhani y Share Tech Mono (Google Fonts) |
-| Colores | Fondo `#07080d` · Cian `#00d9ff` · Magenta `#ff2bd6` · Texto `#f5f7ff` |
+| Colores | Fondo `#07080d` · Cian `#00d9ff` · Magenta `#ff2bd6` · Texto `#f5f7ff` · WhatsApp `#25d366` |
+| Imágenes de Drive | Miniaturas `=w600`, visor ampliado `=w1600` (Drive las bloquea en `localhost`; en el dominio cargan bien) |
 | Publicar cambios | commit + push a `main` (se actualiza en 1–2 min) |
 
 ## Pendientes
+- Imágenes de **Fitness Sport Prime** (3 JPG 1080×1350) → `img/fitness/`, y agregar el proyecto como PROPUESTA en primer lugar de Diseños.
+- Dos marcas ficticias en camino (barbería y pastelería), como CONCEPTO.
+- Confirmar si el clip de Dreyer fue un encargo real.
+- Testimonios de clientes.
 - Alias de FormSubmit para quitar el Gmail del código.
-- Imagen de Starclans.
-- Descripciones de empleos y años de Bonbonss y FyG Gasfitería.
+- Imagen de Starclans; descripciones de empleos; años de Bonbonss y FyG Gasfitería.
