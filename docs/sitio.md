@@ -43,6 +43,11 @@ Sitio de una sola página con estética de "consola mecánica" (fondo oscuro, ci
 
 Las imágenes pueden ser ID de Google Drive o rutas locales `img/...`. Etiqueta `badge`: **PROPUESTA** (no fue encargo pagado) o **CONCEPTO** (marca ficticia).
 
+### Fitness Sport Prime — Redes sociales · Gimnasio (2026) · PROPUESTA
+- **Rol:** Diseño de posts para Instagram · **Herramientas:** Illustrator · IA generativa
+- Imágenes: `img/fitness/` (1 Apertura, 2 Áreas, 3 Verano; 1080×1350, exportadas del diseño en claude.ai)
+- Propuesta de contenido para Fitness Sport Prime, gimnasio de Arica que estrenaba sede frente a Playa Chinchorro. La serie anuncia la apertura con un mapa de ubicación, presenta todas las áreas de entrenamiento en un solo lugar y lanza la escuela de verano en la playa. Línea gráfica de alto contraste en negro y verde lima, tipografía condensada y fotos ambientadas en la costa de Arica.
+
 ### Fumix — Logotipo · Banda (2023)
 - **Rol:** Diseño de logotipo · **Herramientas:** Illustrator · Photoshop
 - Fumix es una banda de Arica dedicada a versionar temas de series animadas, tanto de anime como de animación occidental. El grupo pidió expresamente que su logotipo reuniera distintos elementos de la cultura popular, para mostrar que forma parte del mundo fandom. El resultado es una marca que mezcla referencias reconocibles para su público y transmite, de un vistazo, el espíritu nostálgico y festivo de sus presentaciones.
@@ -169,7 +174,7 @@ Se quitó del sitio (no ayudaba a vender). Datos, por si se quieren reutilizar:
 | Publicar cambios | commit + push a `main` (se actualiza en 1–2 min) |
 
 ## Pendientes
-- Imágenes de **Fitness Sport Prime** (3 JPG 1080×1350) → `img/fitness/`, y agregar el proyecto como PROPUESTA en primer lugar de Diseños.
+- Post "Escuela de verano" (Fitness Sport Prime) aún dice "[Ene – Feb]" y "[Edades]" (texto de relleno del diseño original).
 - Dos marcas ficticias en camino (barbería y pastelería), como CONCEPTO.
 - Confirmar si el clip de Dreyer fue un encargo real.
 - Testimonios de clientes.
