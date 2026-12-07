@@ -170,12 +170,13 @@ Se quitó del sitio (no ayudaba a vender). Datos, por si se quieren reutilizar:
 | Formulario | FormSubmit (activado) |
 | Tipografías | Rajdhani y Share Tech Mono (Google Fonts) |
 | Colores | Fondo `#07080d` · Cian `#00d9ff` · Magenta `#ff2bd6` · Texto `#f5f7ff` · WhatsApp `#25d366` |
-| Imágenes de Drive | Miniaturas `=w600`, visor ampliado `=w1600` (Drive las bloquea en `localhost`; en el dominio cargan bien) |
+| Imágenes | Guardadas en el sitio: `img/drive/<id>-s.webp` (600 px, miniaturas) y `-l.webp` (1600 px, visor). Los archivos de Drive son privados y exigen iniciar sesión, por eso no se enlazan directo. Para agregar una imagen nueva: exportarla a esos dos tamaños o usar una ruta `img/...` |
 | Publicar cambios | commit + push a `main` (se actualiza en 1–2 min) |
 
 ## Pendientes
 - Post "Escuela de verano" (Fitness Sport Prime) aún dice "[Ene – Feb]" y "[Edades]" (texto de relleno del diseño original).
 - Dos marcas ficticias en camino (barbería y pastelería), como CONCEPTO.
+- Lata Açaí de Blox: el archivo .ai pesa más de 10 MB y no se pudo bajar; falta exportarla a PNG/JPG.
 - Confirmar si el clip de Dreyer fue un encargo real.
 - Testimonios de clientes.
 - Alias de FormSubmit para quitar el Gmail del código.
